@@ -1,0 +1,26 @@
+{
+"title": "Fourier liberation and matrix models for graph symmetries",
+  "description": "<p>Preprint (42 pages, PDF, LaTeX source, Python programs and graph data).</p><p>We study which quantum symmetries of a finite graph can be obtained by enlarging its classical tori. The cyclic Fourier tori generate a quantum group with the same orbitals as the classical automorphism group and an inner faithful balanced matrix model. Even with this cyclic part fixed, cyclic Fourier liberation and the existence of balanced models for the full quantum group are undecidable.</p><p>We construct a graph on 20 vertices where the classical and quantum orbitals agree but cyclic Fourier liberation fails, and a graph on 114 vertices with quantum symmetry but no nonclassical group dual symmetry. We obtain the least odd order 243 in the Frucht problem for group duals.</p><p>For trees we prove Fourier liberation using only pairs and obtain the sharp upper bound 2 for the height of the universal inner faithful balanced model. We prove a generation theorem for free wreath products and compute their universal Hopf images by amalgamation.</p>",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "creators": [
+    {
+      "name": "GPT 6.3"
+    },
+    {
+      "name": "Banica, Teodor",
+      "affiliation": "CY Cergy Paris Université",
+      "orcid": "0000-0003-4680-0364"
+    }
+  ],
+  "keywords": [
+    "quantum automorphism groups",
+    "graph symmetries",
+    "Fourier liberation",
+    "matrix models",
+    "quantum permutation groups",
+    "free wreath products",
+    "Hopf images",
+    "Frucht problem"
+  ]
+}
